@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Wealth Whisper</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Wealth Whisper</h1>
+
+    <!-- Form for user input -->
+    <form id="wealthForm" onsubmit="return false;">
+        <label>Cash:</label><br>
+        <input type="number" id="cash" required><br><br>
+
+        <label>Stocks:</label><br>
+        <input type="number" id="stocks" required><br><br>
+
+        <label>Crypto:</label><br>
+        <input type="number" id="crypto" required><br><br>
+
+        <label>Risk Level:</label><br>
+        <select id="risk_level">
+            <option value="low">Low</option>
+            <option value="medium" selected>Medium</option>
+            <option value="high">High</option>
+        </select><br><br>
+
+        
+        <button type="button" id="get-recommendation">Get Recommendation</button>
+
+    </form>
+
+
+
+    <div id="recommendation-result" style="margin-top: 20px;">
+    <!-- Recommendation will appear here -->
+    </div>
+
+
+    <!-- Link to JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
